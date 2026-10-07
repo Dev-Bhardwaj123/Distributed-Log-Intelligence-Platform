@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+    <Document>
+
+        <name>Geospatial API Sample</name>
+
+        <Placemark>
+            <name>Sample Polygon</name>
+            <Polygon>
+                <outerBoundaryIs>
+                    <LinearRing>
+                        <coordinates>
+                            80.9400,26.8400,0
+                            80.9410,26.8400,0
+                            80.9410,26.8410,0
+                            80.9400,26.8410,0
+                            80.9400,26.8400,0
+                        </coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+
+        <Placemark>
+            <name>Sample Line</name>
+            <LineString>
+                <coordinates>
+                    80.9400,26.8400,0
+                    80.9410,26.8410,0
+                </coordinates>
+            </LineString>
+        </Placemark>
+
+        <Placemark>
+            <name>Sample Point</name>
+            <Point>
+                <coordinates>
+                    80.9405,26.8405,0
+                </coordinates>
+            </Point>
+        </Placemark>
+
+    </Document>
+</kml>
