@@ -707,3 +707,11 @@ The current implementation processes uploaded files synchronously because the as
 For very large geospatial files, synchronous processing could result in long-running HTTP requests.
 
 A production implementation could move processing to a background task system and return a job ID that the client could use to check processing status.
+
+### Learning
+
+This project provided practical experience in building a geospatial backend from scratch using FastAPI, GeoPandas, Shapely, and SQLAlchemy. The main learning areas were handling KML and Shapefile data, working with different geometry types, transforming geographic CRS data into projected CRS for accurate measurements, and designing APIs for file processing and measurement retrieval. It also reinforced the importance of input validation, safe ZIP extraction, graceful error handling, and keeping file-processing logic separate from the API layer.
+
+### Future Scope
+
+The current implementation can be extended with asynchronous/background processing for larger files, PostGIS for scalable spatial storage and querying, support for additional geospatial formats such as GeoJSON and GeoPackage, more geometry measurements such as perimeter and centroid, configurable CRS selection for different regions, authentication and authorization, cloud object storage, and improved automated test coverage for edge cases and invalid geospatial data.
